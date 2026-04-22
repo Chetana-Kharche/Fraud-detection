@@ -1,0 +1,39 @@
+# Node modules
+node_modules/
+
+# Environment variables (VERY IMPORTANT)
+.env
+
+# Logs
+logs
+*.log
+npm-debug.log*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# VS Code settings (optional)
+.vscode/
+
+# Build folders (if any)
+dist/
+build/
+
+# Temporary files
+*.tmp
+*.temp
+
+# Package lock (optional)
+package-lock.json
+
+# Coverage
+coverage/
+
+# Debug
+*.pid
+*.seed
+
+# Mac system files
+.AppleDouble
+.LSOverride
